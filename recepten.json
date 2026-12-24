@@ -1300,6 +1300,149 @@
         "Haal de pan uit de oven. Top met de tahindressing, koriander, granaatappelmelasse, granaatappelpitjes en zwarte peper."
       ],
       "vega": true
+    },
+    {
+      "id": "chinese-tomatensoep",
+      "naam": "Chinese tomatensoep",
+      "beschrijving": "Zoet-pittige tomatensoep met gember, kip, reepjes omelet en taugé.",
+      "keuken": "Aziatisch",
+      "tijd": 45,
+      "personen": 4,
+      "personenNotitie": "4 personen (geschat)",
+      "foto": null,
+      "fotoBron": "",
+      "bron": "Screenshot van Bjorn",
+      "ingredienten": [
+        {
+          "n": "roma tomaten",
+          "q": 750,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "water",
+          "q": 600,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "bouillonblokje",
+          "mv": "bouillonblokjes",
+          "q": 1,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "heel": true
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 70,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "1 klein blikje"
+        },
+        {
+          "n": "knoflook",
+          "q": 2,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "fijngehakt"
+        },
+        {
+          "n": "gemberwortel",
+          "q": 2.5,
+          "u": "cm",
+          "a": "Groente & fruit",
+          "x": "2 à 3 cm, geraspt"
+        },
+        {
+          "n": "ui",
+          "mv": "uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gesnipperd"
+        },
+        {
+          "n": "gembersiroop",
+          "q": 4,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "ketjap",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "appelmoes",
+          "q": 7,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "sambal",
+          "q": 0.5,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "kipfilet",
+          "mv": "kipfilets",
+          "q": 2,
+          "u": "",
+          "a": "Vlees & vis",
+          "heel": true
+        },
+        {
+          "n": "ei",
+          "mv": "eieren",
+          "q": 2,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "heel": true
+        },
+        {
+          "n": "bosui",
+          "mv": "bosuien",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in ringetjes"
+        },
+        {
+          "n": "taugé",
+          "q": 100,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "olie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast",
+          "x": "scheut, om te bakken"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Snijd de tomaten kruislings in en leg ze 30 seconden in heet water. Leg ze daarna meteen in een bak met ijskoud water, zodat ze niet verder garen.",
+        "Trek het velletje van de tomaten, snijd ze in partjes en haal het zachte vruchtvlees met de pitjes eruit.",
+        "Snipper de ui, rasp de gember en hak de knoflook fijn. Bak ze kort aan in een soeppan met een scheut olie.",
+        "Voeg de tomatenpuree toe en bak even mee om te ontzuren.",
+        "Doe het water, de tomaten, het bouillonblokje, de gembersiroop, ketjap, appelmoes, sambal en de hele kipfilets in de pan. Laat 20 minuten zachtjes pruttelen, tot de kip gaar is.",
+        "Haal de kip uit de pan, snijd in kleine blokjes en houd apart.",
+        "Kluts de eieren, bak er een dunne omelet van, rol op en snijd in dunne reepjes.",
+        "Pureer de soep glad met een staafmixer. Breng op smaak met zout en peper en eventueel wat extra appelmoes en gembersiroop.",
+        "Doe de kip terug in de soep en warm kort door. Serveer met de omeletreepjes, taugé en bosui."
+      ],
+      "vega": false
     }
   ]
 }
