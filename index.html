@@ -328,9 +328,9 @@ function beeld(r){
 function pastTijd(t){
   return filter.tijd === 'alles' || (filter.tijd === 'snel' && t <= 30) || (filter.tijd === 'midden' && t > 30 && t <= 60) || (filter.tijd === 'lang' && t > 60);
 }
-const EMOJI = { Alles:'🍽️', Italiaans:'🍝', Indiaas:'🍛', Grieks:'🫒', Surinaams:'🫓', Aziatisch:'🥢', Hollands:'🥔', 'Midden-Oosters':'🧆', Fusion:'🌯', Indisch:'🌶️', Amerikaans:'🥪', Zoet:'🍰' };
-// Zoet bak je als heel recept, de rest begint op 2 personen
-const startP = r => r && r.keuken === 'Zoet' ? r.personen : 2;
+const EMOJI = { Alles:'🍽️', Italiaans:'🍝', Indiaas:'🍛', Grieks:'🫒', Surinaams:'🫓', Aziatisch:'🥢', Hollands:'🥔', 'Midden-Oosters':'🧆', Fusion:'🌯', Indisch:'🌶️', Amerikaans:'🥪', Zoet:'🍰', Hapjes:'🥨', Drinken:'🍹' };
+// Zoet, hapjes en drinken maak je als heel recept, de rest begint op 2 personen
+const startP = r => r && ['Zoet', 'Hapjes', 'Drinken'].includes(r.keuken) ? r.personen : 2;
 const SNEL = [ ['t','snel','Snel klaar','⚡','#FF8A1F'], ['t','midden','Avondje','🍳','#5B3F6E'], ['t','lang','Uitpakken','🍲','#E9A7B4'], ['v','1','Vega','🌱','#BFD9E2'] ];
 function pastZoek(r){
   const q = filter.q.trim().toLowerCase(); if (!q) return true;

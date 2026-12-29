@@ -3905,6 +3905,3537 @@
         "Verwarm de oven voor op 180 °C en bak de koeken 12–13 minuten."
       ],
       "vega": true
+    },
+    {
+      "id": "zoete-aardappel-gochujang-gehakt",
+      "naam": "Zoete aardappel met gochujang-gehakt",
+      "beschrijving": "Geroosterde zoete aardappel met pittig gehakt en frisse tomatensalsa.",
+      "keuken": "Fusion",
+      "tijd": 60,
+      "personen": 2,
+      "foto": "foto/zoete-aardappel-gochujang-gehakt.jpg",
+      "fotoBron": "@lynnvandevorst (Instagram)",
+      "bron": "Instagram – @lynnvandevorst",
+      "ingredienten": [
+        {
+          "n": "zoete aardappel",
+          "mv": "zoete aardappels",
+          "q": 3,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gehalveerd"
+        },
+        {
+          "n": "gehakt",
+          "q": 200,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "vega kan ook"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "gochujang",
+          "q": 1,
+          "u": "tl",
+          "a": "Blik & potten",
+          "x": "wordt snel pittig"
+        },
+        {
+          "n": "komkommer",
+          "mv": "komkommers",
+          "q": 0.5,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in blokjes"
+        },
+        {
+          "n": "cherrytomaten",
+          "q": 200,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "in blokjes"
+        },
+        {
+          "n": "zoetzure rode ui",
+          "q": 1,
+          "u": "hand",
+          "a": "Blik & potten",
+          "x": "fijngesneden"
+        },
+        {
+          "n": "peterselie",
+          "q": 1,
+          "u": "hand",
+          "a": "Groente & fruit",
+          "x": "platte, fijngesneden"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 0.25,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "sap"
+        },
+        {
+          "n": "crème fraîche",
+          "q": 1,
+          "u": "el",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "olijfolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 200 °C. Wrijf de zoete aardappels in met olijfolie, zout en peper en leg ze met de platte kant naar beneden op een bakplaat met bakpapier.",
+        "Rooster ze 50 minuten.",
+        "Bak het gehakt met de tomatenpuree en gochujang goudbruin in een scheut olijfolie.",
+        "Meng de komkommer, tomaat, rode ui en peterselie met olijfolie, citroensap, zout en peper.",
+        "Serveer de zoete aardappel met het gehakt, de salsa en de crème fraîche."
+      ],
+      "vega": false
+    },
+    {
+      "id": "romige-chorizo-pasta",
+      "naam": "Romige chorizopasta met burrata",
+      "beschrijving": "Rigatoni in een kruidige tomatenroomsaus met chorizo en gehakt.",
+      "keuken": "Italiaans",
+      "tijd": 35,
+      "tijdNotitie": "tijd geschat",
+      "personen": 4,
+      "personenNotitie": "4 personen (geschat)",
+      "foto": "foto/romige-chorizo-pasta.jpg",
+      "fotoBron": "@diekokendeindo (Instagram)",
+      "bron": "Instagram – @diekokendeindo",
+      "ingredienten": [
+        {
+          "n": "pasta",
+          "q": 400,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "bijvoorbeeld rigatoni"
+        },
+        {
+          "n": "ui",
+          "mv": "uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in blokjes"
+        },
+        {
+          "n": "rode paprika",
+          "mv": "rode paprika's",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in blokjes"
+        },
+        {
+          "n": "chorizo",
+          "mv": "chorizo's",
+          "q": 1,
+          "u": "",
+          "a": "Vlees & vis",
+          "x": "in blokjes"
+        },
+        {
+          "n": "gehakt",
+          "q": 300,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "rundergehakt"
+        },
+        {
+          "n": "knoflookpoeder",
+          "q": 1,
+          "u": "el",
+          "a": "Kruiden & specerijen",
+          "x": "of 4 tenen verse knoflook"
+        },
+        {
+          "n": "paprikapoeder",
+          "q": 1,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "komijnpoeder",
+          "q": 0.5,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 70,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "1 klein blikje"
+        },
+        {
+          "n": "tomatenblokjes",
+          "q": 1,
+          "u": "blik",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "water",
+          "q": 150,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "bouillonblokje",
+          "mv": "bouillonblokjes",
+          "q": 1,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "x": "runder",
+          "heel": true
+        },
+        {
+          "n": "roomkaas",
+          "q": 150,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "Parmezaanse kaas",
+          "q": 40,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "burrata",
+          "mv": "burrata's",
+          "q": 1,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "heel": true
+        },
+        {
+          "n": "zout",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Kook de pasta in ruim water met zout. Bewaar een beetje kookvocht.",
+        "Bak de chorizo krokant en schep hem uit de pan. Fruit de ui en paprika in hetzelfde vet.",
+        "Bak de tomatenpuree 2 minuten mee. Voeg het gehakt, paprikapoeder, knoflookpoeder en de komijn toe en bak 5–7 minuten.",
+        "Voeg de tomatenblokjes, het water en het bouillonblokje toe en laat 5 minuten op laag vuur inkoken.",
+        "Roer de chorizo, Parmezaan en roomkaas erdoor en laat nog 3–5 minuten indikken.",
+        "Schep de pasta met een beetje kookvocht door de saus en serveer met burrata."
+      ],
+      "vega": false
+    },
+    {
+      "id": "aubergine-tomatencurry",
+      "naam": "Aubergine-tomatencurry",
+      "beschrijving": "Milde curry met geroosterde aubergine, kokosmelk en kikkererwten. Veganistisch te maken.",
+      "keuken": "Indiaas",
+      "tijd": 30,
+      "personen": 4,
+      "foto": "foto/aubergine-tomatencurry.jpg",
+      "fotoBron": "@quirinesmit (Instagram)",
+      "bron": "Instagram – @quirinesmit",
+      "ingredienten": [
+        {
+          "n": "aubergine",
+          "mv": "aubergines",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in reepjes"
+        },
+        {
+          "n": "ui",
+          "mv": "uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "groot, gesnipperd"
+        },
+        {
+          "n": "gemberwortel",
+          "q": 3,
+          "u": "cm",
+          "a": "Groente & fruit",
+          "x": "geraspt"
+        },
+        {
+          "n": "tomatenblokjes",
+          "q": 1,
+          "u": "blik",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "kokosmelk",
+          "q": 1,
+          "u": "blik",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "kikkererwten",
+          "q": 200,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "uit blik, naar keuze"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "agavesiroop",
+          "q": 1,
+          "u": "tl",
+          "a": "Voorraadkast",
+          "x": "of ahornsiroop"
+        },
+        {
+          "n": "limoen",
+          "mv": "limoenen",
+          "q": 0.5,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "sap"
+        },
+        {
+          "n": "komijnpoeder",
+          "q": 1.5,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "korianderpoeder",
+          "q": 1.5,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "kurkuma",
+          "q": 1,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "garam masala",
+          "q": 1.5,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "gerookt paprikapoeder",
+          "q": 1,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "mosterdzaad",
+          "q": 1,
+          "u": "tl",
+          "a": "Kruiden & specerijen",
+          "x": "naar keuze"
+        },
+        {
+          "n": "curryblaadje",
+          "mv": "curryblaadjes",
+          "q": 8,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "x": "naar keuze"
+        },
+        {
+          "n": "koriander",
+          "q": null,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "voor erover"
+        },
+        {
+          "n": "yoghurt",
+          "q": null,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "of plantaardige yoghurt, voor erbij"
+        },
+        {
+          "n": "rijst",
+          "q": 300,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "of naan, hoeveelheid geschat"
+        },
+        {
+          "n": "olijfolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 220 °C. Meng de aubergine met olie en zout en rooster 20–25 minuten goudbruin.",
+        "Kook de rijst volgens de verpakking.",
+        "Fruit de ui een paar minuten. Bak de gember en tomatenpuree 2 minuten mee.",
+        "Roer de komijn, koriander, kurkuma en het paprikapoeder erdoor.",
+        "Voeg de tomatenblokjes toe en laat 10 minuten inkoken.",
+        "Voeg de kokosmelk, kikkererwten en agavesiroop toe en laat 10 minuten zachtjes sudderen.",
+        "Schep de aubergine, garam masala en het limoensap erdoor. Breng op smaak met zout en laat nog 5 minuten pruttelen.",
+        "Bak naar keuze het mosterdzaad en de curryblaadjes kort in hete olie en schenk dat over de curry. Serveer met koriander, yoghurt en rijst."
+      ],
+      "vega": true
+    },
+    {
+      "id": "risotto-chorizo",
+      "naam": "Risotto met chorizo en doperwten",
+      "beschrijving": "Romige risotto met uitgebakken chorizo, doperwten en citroen.",
+      "keuken": "Italiaans",
+      "tijd": 45,
+      "tijdNotitie": "tijd geschat",
+      "personen": 4,
+      "personenNotitie": "4 personen (geschat)",
+      "foto": "foto/risotto-chorizo.jpg",
+      "fotoBron": "@a_twisted_chef (Instagram)",
+      "bron": "Instagram – @a_twisted_chef",
+      "ingredienten": [
+        {
+          "n": "chorizo",
+          "q": 225,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "200 à 250 g, in blokjes"
+        },
+        {
+          "n": "risottorijst",
+          "q": 400,
+          "u": "g",
+          "a": "Pasta, rijst & granen"
+        },
+        {
+          "n": "sjalot",
+          "mv": "sjalotten",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "fijngesnipperd"
+        },
+        {
+          "n": "knoflook",
+          "q": 2,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "in plakjes"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "witte wijn",
+          "q": 200,
+          "u": "ml",
+          "a": "Blik & potten",
+          "x": "droog"
+        },
+        {
+          "n": "bouillon",
+          "q": 1500,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "groentebouillon, warm"
+        },
+        {
+          "n": "doperwten",
+          "q": 300,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "diepvries"
+        },
+        {
+          "n": "Parmezaanse kaas",
+          "q": 60,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "fijn geraspt"
+        },
+        {
+          "n": "boter",
+          "q": 40,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "koud, in blokjes"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "rasp, en sap van een halve"
+        },
+        {
+          "n": "bieslook",
+          "q": null,
+          "u": "",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Bak de chorizo langzaam uit in een ruime pan. Schep hem eruit en laat uitlekken.",
+        "Fruit de sjalot, knoflook en tomatenpuree in het vet. Bak de rijst een paar minuten mee.",
+        "Schenk de wijn erbij en laat verdampen. Voeg daarna steeds een lepel warme bouillon toe en roer tot die is opgenomen. Dit duurt ongeveer 20 minuten.",
+        "Roer de doperwten erdoor en warm ze even mee. Zet het vuur uit als de rijst gaar is.",
+        "Roer de Parmezaan, de helft van de chorizo, de citroenrasp, wat citroensap en de boter erdoor. Laat 5 minuten staan met de deksel op de pan.",
+        "Serveer met extra Parmezaan, de rest van de chorizo en bieslook."
+      ],
+      "vega": false
+    },
+    {
+      "id": "dubbele-krabburger",
+      "naam": "Dubbele krabburger",
+      "beschrijving": "Burger met twee dunne schijven rundvlees, kaas en augurk, naar Spongebob.",
+      "keuken": "Amerikaans",
+      "tijd": 20,
+      "tijdNotitie": "tijd geschat",
+      "personen": 1,
+      "personenNotitie": "1 burger",
+      "foto": "foto/dubbele-krabburger.jpg",
+      "fotoBron": "@marckoolenpt (Instagram)",
+      "bron": "Instagram – @marckoolenpt",
+      "ingredienten": [
+        {
+          "n": "hamburgerbroodje",
+          "mv": "hamburgerbroodjes",
+          "q": 1,
+          "u": "",
+          "a": "Brood & wraps",
+          "heel": true
+        },
+        {
+          "n": "gehakt",
+          "q": 100,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "extra mager, verdeeld over 2 burgers"
+        },
+        {
+          "n": "kaas",
+          "q": 10,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "jong belegen"
+        },
+        {
+          "n": "plak burgerkaas",
+          "mv": "plakken burgerkaas",
+          "q": 1,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "heel": true
+        },
+        {
+          "n": "ketchup",
+          "q": 1,
+          "u": "tl",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "mosterd",
+          "q": 1,
+          "u": "tl",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "plakje augurk",
+          "mv": "plakjes augurk",
+          "q": 4,
+          "u": "",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "ring rode ui",
+          "mv": "ringen rode ui",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "blad sla",
+          "mv": "blaadjes sla",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "heel": true
+        },
+        {
+          "n": "plakje tomaat",
+          "mv": "plakjes tomaat",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "heel": true
+        },
+        {
+          "n": "paprikapoeder",
+          "q": null,
+          "u": "",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "uienpoeder",
+          "q": null,
+          "u": "",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Breng het gehakt op smaak met peper, paprikapoeder en uienpoeder en vorm er 2 dunne burgers van.",
+        "Bak de burgers in een hete pan ongeveer 2 minuten per kant. Leg op de ene de jong belegen kaas en op de andere de burgerkaas en laat smelten.",
+        "Rooster het broodje kort op de snijkanten.",
+        "Beleg met de burgers, ketchup, mosterd, augurk, rode ui, tomaat en sla."
+      ],
+      "vega": false
+    },
+    {
+      "id": "shawarmarol",
+      "naam": "Krokante shawarmarol",
+      "beschrijving": "Dun platbrood gevuld met kip, paprika en yoghurtsaus, krokant gebakken met sumak.",
+      "keuken": "Midden-Oosters",
+      "tijd": 45,
+      "tijdNotitie": "tijd geschat, zonder extra marineren",
+      "personen": 4,
+      "personenNotitie": "4 personen (geschat)",
+      "foto": "foto/shawarmarol.jpg",
+      "fotoBron": "@a_twisted_chef (Instagram)",
+      "bron": "Instagram – @a_twisted_chef",
+      "ingredienten": [
+        {
+          "n": "kippendijfilet",
+          "q": 770,
+          "u": "g",
+          "a": "Vlees & vis"
+        },
+        {
+          "n": "Griekse yoghurt",
+          "q": 2,
+          "u": "el",
+          "a": "Zuivel & eieren",
+          "x": "voor de marinade"
+        },
+        {
+          "n": "shawarmakruiden",
+          "q": 2,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten",
+          "x": "1 voor de marinade, 1 voor het bestrijken"
+        },
+        {
+          "n": "knoflook",
+          "q": 3,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "2 voor de marinade, 1 voor de saus"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "sap, voor de marinade en de saus"
+        },
+        {
+          "n": "granaatappelmelasse",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten",
+          "x": "1 à 2 el"
+        },
+        {
+          "n": "platbrood",
+          "mv": "platbroden",
+          "q": 4,
+          "u": "",
+          "a": "Brood & wraps",
+          "x": "groot, aantal geschat",
+          "heel": true
+        },
+        {
+          "n": "rode paprika",
+          "mv": "rode paprika's",
+          "q": 3,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in dunne reepjes"
+        },
+        {
+          "n": "rode ui",
+          "mv": "rode uien",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in dunne ringen"
+        },
+        {
+          "n": "Griekse yoghurt",
+          "q": 200,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "voor de saus, hoeveelheid geschat"
+        },
+        {
+          "n": "dille",
+          "q": 1,
+          "u": "hand",
+          "a": "Groente & fruit",
+          "x": "vers, voor de saus"
+        },
+        {
+          "n": "peterselie",
+          "q": 1,
+          "u": "hand",
+          "a": "Groente & fruit",
+          "x": "voor de saus"
+        },
+        {
+          "n": "za'atar",
+          "q": 2,
+          "u": "el",
+          "a": "Kruiden & specerijen",
+          "x": "1 voor de saus, 1 à 2 tl voor het bestrijken"
+        },
+        {
+          "n": "sumak",
+          "q": 2,
+          "u": "tl",
+          "a": "Kruiden & specerijen",
+          "x": "1 à 2 tl"
+        },
+        {
+          "n": "olijfolie",
+          "q": 5,
+          "u": "el",
+          "a": "Voorraadkast",
+          "x": "voor het bestrijken en bakken"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Meng 2 el yoghurt met de shawarmakruiden, 1 el tomatenpuree, 2 geraspte tenen knoflook, wat citroensap, zout en peper. Marineer de kip hierin. Langer is lekkerder, meteen bakken kan ook.",
+        "Bak de kip op hoog vuur in olijfolie rondom bruin en gaar. Haal uit de pan en snijd in reepjes.",
+        "Bak de paprika en rode ui in dezelfde pan met een klein scheutje water en laat ze goed kleuren.",
+        "Meng 200 g yoghurt met 1 geraspte teen knoflook, de dille, peterselie, citroensap, 1 el za'atar, zout en peper.",
+        "Snijd de platbroden open tot twee dunne vellen en leg die op elkaar. Beleg met saus, groente en kip en rol strak op.",
+        "Roer 4 el olijfolie met 1 el tomatenpuree, de sumak, de rest van de za'atar en de granaatappelmelasse door elkaar.",
+        "Bak de rollen een paar minuten per kant in de pan en bestrijk ze ondertussen met het mengsel. Serveer met de rest van de saus."
+      ],
+      "vega": false
+    },
+    {
+      "id": "pompoen-hot-honey-chorizo",
+      "naam": "Geroosterde pompoen met chorizo en stracciatella",
+      "beschrijving": "Zoete pompoen met romige kaas en pittige honingchorizo. Een voor- of bijgerecht.",
+      "keuken": "Fusion",
+      "tijd": 40,
+      "personen": 2,
+      "personenNotitie": "2 personen, als voor- of bijgerecht",
+      "foto": "foto/pompoen-hot-honey-chorizo.jpg",
+      "fotoBron": "@selliefood (Instagram)",
+      "bron": "Instagram – @selliefood",
+      "ingredienten": [
+        {
+          "n": "plak flespompoen",
+          "mv": "plakken flespompoen",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "ongeveer 3 cm dik",
+          "heel": true
+        },
+        {
+          "n": "takje rozemarijn",
+          "mv": "takjes rozemarijn",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "plus extra voor erover"
+        },
+        {
+          "n": "chorizo",
+          "mv": "chorizo's",
+          "q": 0.5,
+          "u": "",
+          "a": "Vlees & vis",
+          "x": "in blokjes, zonder vel"
+        },
+        {
+          "n": "honing",
+          "q": 2,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "chilivlokken",
+          "q": 0.25,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "stracciatella",
+          "q": 4,
+          "u": "el",
+          "a": "Zuivel & eieren",
+          "x": "of 1 burrata"
+        },
+        {
+          "n": "olijfolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 180 °C. Halveer de plakken pompoen, bestrijk met olijfolie, bestrooi met zout en leg de rozemarijn erop.",
+        "Rooster 30 minuten.",
+        "Bak de chorizo goudbruin in een droge pan. Verwarm de honing met de chilivlokken in een pannetje en schep de chorizo erdoor.",
+        "Leg de pompoen op borden, schep de stracciatella erop en verdeel de chorizo met honing erover. Maak af met rozemarijn."
+      ],
+      "vega": false
+    },
+    {
+      "id": "patatje-stoof-indonesisch",
+      "naam": "Patatje stoof op Indonesische wijze",
+      "beschrijving": "Friet met zacht stoofvlees in ketjap, steranijs en sambal.",
+      "keuken": "Indisch",
+      "tijd": 210,
+      "tijdNotitie": "waarvan 3 uur stoven",
+      "personen": 4,
+      "personenNotitie": "4 personen (geschat)",
+      "foto": "foto/patatje-stoof-indonesisch.jpg",
+      "fotoBron": "@a_twisted_chef (Instagram)",
+      "bron": "Instagram – @a_twisted_chef",
+      "ingredienten": [
+        {
+          "n": "stoofvlees",
+          "q": 800,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "in stukken van 2 cm"
+        },
+        {
+          "n": "sjalot",
+          "mv": "sjalotten",
+          "q": 3,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "groot, in dunne ringen"
+        },
+        {
+          "n": "knoflook",
+          "q": 3,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "in dunne plakjes"
+        },
+        {
+          "n": "laurierblad",
+          "mv": "laurierbladeren",
+          "q": 3,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "heel": true
+        },
+        {
+          "n": "kruidnagel",
+          "mv": "kruidnagels",
+          "q": 3,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "heel": true
+        },
+        {
+          "n": "steranijs",
+          "mv": "steranijs",
+          "q": 2,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "heel": true
+        },
+        {
+          "n": "sambal",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten",
+          "x": "manis"
+        },
+        {
+          "n": "ketjap",
+          "q": 6,
+          "u": "el",
+          "a": "Blik & potten",
+          "x": "manis"
+        },
+        {
+          "n": "bouillon",
+          "q": 200,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "runderbouillon"
+        },
+        {
+          "n": "bloem",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "plak ontbijtkoek",
+          "mv": "plakken ontbijtkoek",
+          "q": 2,
+          "u": "",
+          "a": "Brood & wraps",
+          "x": "naar keuze"
+        },
+        {
+          "n": "friet",
+          "q": 800,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "twisterfriet, hoeveelheid geschat"
+        },
+        {
+          "n": "gebakken uitjes",
+          "q": null,
+          "u": "",
+          "a": "Blik & potten",
+          "x": "voor erover"
+        },
+        {
+          "n": "bosui",
+          "mv": "bosuien",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "of bieslook, voor erover"
+        },
+        {
+          "n": "mayonaise",
+          "q": null,
+          "u": "",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "olie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Bestrooi het vlees met zout, peper en bloem. Bak in een ruime pan met olie rondom goudbruin en schep eruit.",
+        "Bak de sjalot en knoflook in dezelfde pan tot ze beginnen te karamelliseren.",
+        "Doe het vlees terug met de laurier, kruidnagel, steranijs, sambal, bouillon en de helft van de ketjap. Laat met de deksel op de pan minstens 2 uur zacht stoven.",
+        "Haal de deksel eraf, voeg naar keuze de ontbijtkoek toe en laat nog 1 uur indikken. Roer de rest van de ketjap erdoor.",
+        "Bak de friet in de oven of airfryer volgens de verpakking.",
+        "Haal de laurier, kruidnagel en steranijs eruit. Schep de stoof over de friet en maak af met gebakken uitjes, bosui en mayonaise."
+      ],
+      "vega": false
+    },
+    {
+      "id": "lasagne-chorizo-gehakt",
+      "naam": "Lasagne met chorizo, gehakt en groente",
+      "beschrijving": "Volle lasagne met chorizo, gehakt, courgette en paprika onder een laag bechamel.",
+      "keuken": "Italiaans",
+      "tijd": 90,
+      "tijdNotitie": "tijd geschat",
+      "personen": 6,
+      "foto": "foto/lasagne-chorizo-gehakt.jpg",
+      "fotoBron": "@indi.foodhabits (Instagram)",
+      "bron": "Instagram – @indi.foodhabits",
+      "ingredienten": [
+        {
+          "n": "lasagneblad",
+          "mv": "lasagnebladen",
+          "q": 9,
+          "u": "",
+          "a": "Pasta, rijst & granen",
+          "x": "vers",
+          "heel": true
+        },
+        {
+          "n": "chorizo",
+          "q": 135,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "in stukjes"
+        },
+        {
+          "n": "gehakt",
+          "q": 500,
+          "u": "g",
+          "a": "Vlees & vis"
+        },
+        {
+          "n": "knoflook",
+          "q": 5,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "fijngesneden"
+        },
+        {
+          "n": "ui",
+          "q": 150,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "witte, gesnipperd"
+        },
+        {
+          "n": "wortel",
+          "mv": "wortels",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in stukjes"
+        },
+        {
+          "n": "courgette",
+          "mv": "courgettes",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in stukjes"
+        },
+        {
+          "n": "rode paprika",
+          "mv": "rode paprika's",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in stukjes"
+        },
+        {
+          "n": "passata",
+          "q": 160,
+          "u": "g",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "tomatenblokjes",
+          "q": 2,
+          "u": "blik",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 140,
+          "u": "g",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "mozzarella",
+          "q": 100,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "geraspt"
+        },
+        {
+          "n": "Parmezaanse kaas",
+          "q": 45,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "30 g voor erover, 15 g voor de bechamel"
+        },
+        {
+          "n": "bloem",
+          "q": 40,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "voor de bechamel"
+        },
+        {
+          "n": "boter",
+          "q": 40,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "of margarine, voor de bechamel"
+        },
+        {
+          "n": "melk",
+          "q": 400,
+          "u": "ml",
+          "a": "Zuivel & eieren",
+          "x": "halfvol, voor de bechamel"
+        },
+        {
+          "n": "paprikapoeder",
+          "q": null,
+          "u": "",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "Italiaanse kruiden",
+          "q": null,
+          "u": "",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "basilicum",
+          "q": null,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "voor erover"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 180 °C.",
+        "Bak de chorizo tot hij kleurt. Bak het gehakt erbij rul en breng op smaak met zout, peper, paprikapoeder en Italiaanse kruiden.",
+        "Voeg de ui, knoflook, wortel, courgette en paprika toe en bak 5–7 minuten.",
+        "Bak de tomatenpuree 2 minuten mee. Voeg de passata en tomatenblokjes toe en laat minstens 15 minuten pruttelen.",
+        "Smelt voor de bechamel de boter en roer de bloem erdoor. Voeg de melk beetje bij beetje toe en laat al roerend indikken. Roer 15 g Parmezaan erdoor.",
+        "Schep een laagje saus in een ovenschaal en leg er lasagnebladen op. Herhaal dit en eindig met saus en bechamel. Strooi de mozzarella en de rest van de Parmezaan erover.",
+        "Bak 30–35 minuten goudbruin en laat 10 minuten rusten. Maak af met basilicum."
+      ],
+      "vega": false
+    },
+    {
+      "id": "tortellini-chorizo-gegratineerd",
+      "naam": "Gegratineerde tortellini met chorizo",
+      "beschrijving": "Snelle pasta uit één pan met chorizo, spinazie en gesmolten mozzarella.",
+      "keuken": "Italiaans",
+      "tijd": 25,
+      "tijdNotitie": "tijd en stappen aangevuld, het bericht noemt ze niet",
+      "personen": 2,
+      "foto": "foto/tortellini-chorizo-gegratineerd.jpg",
+      "fotoBron": "@lekkerseb (Instagram)",
+      "bron": "Instagram – @lekkerseb",
+      "ingredienten": [
+        {
+          "n": "chorizo",
+          "mv": "chorizo's",
+          "q": 0.5,
+          "u": "",
+          "a": "Vlees & vis",
+          "x": "een derde tot een halve, in plakjes"
+        },
+        {
+          "n": "tortellini",
+          "q": 250,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "vers"
+        },
+        {
+          "n": "spinazie",
+          "q": 400,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "passata",
+          "q": 500,
+          "u": "ml",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "bol mozzarella",
+          "mv": "bollen mozzarella",
+          "q": 1,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "in stukjes"
+        },
+        {
+          "n": "zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Zet de ovengrill aan. Bak de chorizo in een pan die in de oven mag tot het vet eruit komt.",
+        "Voeg de passata toe en breng aan de kook. Laat de spinazie er in delen in slinken.",
+        "Schep de tortellini erdoor en laat ongeveer 4 minuten zachtjes garen.",
+        "Verdeel de mozzarella erover en maal er zwarte peper over.",
+        "Zet ongeveer 5 minuten onder de grill, tot de kaas goudbruin is."
+      ],
+      "vega": false
+    },
+    {
+      "id": "shin-ramyun-pindakaas",
+      "naam": "Opgepimpte instantnoedels",
+      "beschrijving": "Shin Ramyun met pindakaas, krokant gehakt, sugarsnaps en een gepocheerd ei.",
+      "keuken": "Aziatisch",
+      "tijd": 15,
+      "personen": 1,
+      "personenNotitie": "1 persoon",
+      "foto": "foto/shin-ramyun-pindakaas.jpg",
+      "fotoBron": "@lekkerseb (Instagram)",
+      "bron": "Instagram – @lekkerseb",
+      "ingredienten": [
+        {
+          "n": "pakje Shin Ramyun",
+          "mv": "pakjes Shin Ramyun",
+          "q": 1,
+          "u": "",
+          "a": "Pasta, rijst & granen",
+          "heel": true
+        },
+        {
+          "n": "ei",
+          "mv": "eieren",
+          "q": 2,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "1 heel, van de ander alleen de dooier",
+          "heel": true
+        },
+        {
+          "n": "pindakaas",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "sugarsnaps",
+          "q": 125,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "gehakt",
+          "q": 100,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "half-om-half"
+        },
+        {
+          "n": "knoflook",
+          "q": 1,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "naar keuze"
+        },
+        {
+          "n": "sojasaus",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten",
+          "x": "naar keuze"
+        },
+        {
+          "n": "water",
+          "q": 500,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        }
+      ],
+      "stappen": [
+        "Breng het water aan de kook. Bak ondertussen het gehakt met de knoflook rul en krokant en blus af met de sojasaus.",
+        "Roer in een kom de pindakaas, eidooier en de kruiden van de noedels glad.",
+        "Kook de noedels met de gedroogde groente uit het pakje 4 minuten. Doe de sugarsnaps na 1 minuut erbij en pocheer het ei de laatste anderhalve minuut mee.",
+        "Schenk de soep bij het mengsel in de kom en roer goed. Leg het gehakt en het ei erop."
+      ],
+      "vega": false
+    },
+    {
+      "id": "the-beans",
+      "naam": "The Beans",
+      "beschrijving": "Romige witte bonen met tomaat, met frisse rucola en krokante panko.",
+      "keuken": "Fusion",
+      "tijd": 20,
+      "personen": 4,
+      "personenNotitie": "4 personen, of 2 met grote trek",
+      "foto": "foto/the-beans.jpg",
+      "fotoBron": "@veggilaine (Instagram)",
+      "bron": "Instagram – @veggilaine",
+      "ingredienten": [
+        {
+          "n": "olijfolie",
+          "q": 6,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "panko",
+          "q": 55,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "ui",
+          "mv": "uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gele, fijngehakt"
+        },
+        {
+          "n": "knoflook",
+          "q": 4,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "fijngehakt"
+        },
+        {
+          "n": "chilivlokken",
+          "q": 0.5,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 90,
+          "u": "g",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "witte bonen",
+          "q": 2,
+          "u": "blik",
+          "a": "Blik & potten",
+          "x": "cannellini- of limabonen, afgespoeld"
+        },
+        {
+          "n": "slagroom",
+          "q": 250,
+          "u": "ml",
+          "a": "Zuivel & eieren",
+          "x": "of kookroom"
+        },
+        {
+          "n": "zongedroogde tomaten",
+          "q": 100,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "grof gehakt"
+        },
+        {
+          "n": "Parmezaanse kaas",
+          "q": 65,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "of pecorino, geraspt"
+        },
+        {
+          "n": "rucola",
+          "q": 85,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "2 tl rasp en 2 el sap"
+        },
+        {
+          "n": "water",
+          "q": 80,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "brood",
+          "q": null,
+          "u": "",
+          "a": "Brood & wraps",
+          "x": "geroosterd, naar keuze"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Rooster de panko met zout en peper in 2 el olijfolie in ongeveer 3 minuten goudbruin. Laat afkoelen op een bord.",
+        "Bak de ui, knoflook en chilivlokken in 2 el olijfolie in ongeveer 4 minuten zacht.",
+        "Bak de tomatenpuree ongeveer 3 minuten mee, tot die donkerder wordt.",
+        "Voeg de bonen, slagroom, zongedroogde tomaten, de helft van de kaas en het water toe. Laat 5–8 minuten sudderen en breng op smaak.",
+        "Meng de rucola met de panko, citroenrasp, het citroensap, de rest van de kaas en 2 el olijfolie.",
+        "Serveer de bonen met de rucola en geroosterd brood."
+      ],
+      "vega": true
+    },
+    {
+      "id": "gnocchi-chipotle-kip-airfryer",
+      "naam": "Gnocchi met chipotle-kip uit de airfryer",
+      "beschrijving": "Krokante gnocchi met kip, chorizo en gesmolten kaas, helemaal uit de airfryer.",
+      "keuken": "Fusion",
+      "tijd": 30,
+      "personen": 3,
+      "foto": "foto/gnocchi-chipotle-kip-airfryer.jpg",
+      "fotoBron": "@fitfoodiefeed (Instagram)",
+      "bron": "Instagram – @fitfoodiefeed",
+      "ingredienten": [
+        {
+          "n": "gnocchi",
+          "q": 500,
+          "u": "g",
+          "a": "Pasta, rijst & granen"
+        },
+        {
+          "n": "kipfilet",
+          "q": 250,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "in blokjes"
+        },
+        {
+          "n": "chorizo",
+          "q": 70,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "fijngesneden"
+        },
+        {
+          "n": "rode ui",
+          "mv": "rode uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "klein, fijngesneden"
+        },
+        {
+          "n": "rode paprika",
+          "mv": "rode paprika's",
+          "q": 0.5,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "fijngesneden"
+        },
+        {
+          "n": "paprikapoeder",
+          "q": 1,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "passata",
+          "q": 200,
+          "u": "g",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "chipotlepasta",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "honing",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "cheddar",
+          "q": 40,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "geraspt"
+        },
+        {
+          "n": "geraspte kaas",
+          "q": 30,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "mix"
+        },
+        {
+          "n": "bosui",
+          "mv": "bosuien",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in ringetjes"
+        },
+        {
+          "n": "olijfolie",
+          "q": 0.5,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Verwarm de airfryer voor op 200 °C.",
+        "Doe de gnocchi met de olijfolie en wat zout in de mand. Schep de ui, paprika, kip, chorizo en het paprikapoeder erdoor.",
+        "Bak 18–20 minuten en schud af en toe om. Controleer of de kip gaar is.",
+        "Roer de passata, chipotlepasta, honing, zout en peper door elkaar.",
+        "Schep de saus en een derde van de kaas door de gnocchi. Strooi de rest van de kaas en de bosui erover en bak nog 3–5 minuten, tot de kaas gesmolten en krokant is."
+      ],
+      "vega": false
+    },
+    {
+      "id": "spaghetti-boursin",
+      "naam": "Spaghetti Boursin met kipgehaktballetjes",
+      "beschrijving": "Romige spaghetti met kruidenkaas, spinazie en zongedroogde tomaat.",
+      "keuken": "Italiaans",
+      "tijd": 20,
+      "personen": 2,
+      "foto": "foto/spaghetti-boursin.jpg",
+      "fotoBron": "@thamargoesbananas (Instagram)",
+      "bron": "Instagram – @thamargoesbananas",
+      "ingredienten": [
+        {
+          "n": "spaghetti",
+          "q": 100,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "80 à 100 g"
+        },
+        {
+          "n": "rode ui",
+          "mv": "rode uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gesnipperd"
+        },
+        {
+          "n": "zongedroogde tomaten",
+          "q": 75,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "in reepjes"
+        },
+        {
+          "n": "kipgehaktballetjes",
+          "q": 200,
+          "u": "g",
+          "a": "Vlees & vis"
+        },
+        {
+          "n": "kookroom",
+          "q": 200,
+          "u": "ml",
+          "a": "Zuivel & eieren",
+          "x": "of kookzuivel"
+        },
+        {
+          "n": "Boursin",
+          "q": 50,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "spinazie",
+          "q": 2,
+          "u": "hand",
+          "a": "Groente & fruit",
+          "x": "grote handen"
+        },
+        {
+          "n": "Parmezaanse kaas",
+          "q": null,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "voor erover"
+        },
+        {
+          "n": "olie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Kook de spaghetti in ruim water met zout en bewaar een beetje kookvocht.",
+        "Bak de ui en gehaktballetjes in een beetje olie ongeveer 5 minuten met de deksel op de pan, tot de balletjes rondom bruin zijn.",
+        "Schenk de kookroom erbij, voeg de zongedroogde tomaten toe en laat de balletjes op laag vuur in 5–8 minuten gaar worden.",
+        "Roer de Boursin en spinazie erdoor tot de kaas gesmolten en de spinazie geslonken is. Breng op smaak met zout en peper.",
+        "Schep de spaghetti met een beetje kookvocht door de saus en serveer met Parmezaan."
+      ],
+      "vega": false
+    },
+    {
+      "id": "gnocchi-chorizo",
+      "naam": "Gnocchi met chorizo en rode wijn",
+      "beschrijving": "Snelle gnocchi in een volle tomatensaus met chorizo, citroen en peterselie.",
+      "keuken": "Italiaans",
+      "tijd": 15,
+      "personen": 4,
+      "personenNotitie": "4 personen (geschat)",
+      "foto": "foto/gnocchi-chorizo.jpg",
+      "fotoBron": "@a_twisted_chef (Instagram)",
+      "bron": "Instagram – @a_twisted_chef",
+      "ingredienten": [
+        {
+          "n": "gnocchi",
+          "q": 1000,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "kant-en-klaar, 1 à 1½ kg"
+        },
+        {
+          "n": "chorizo",
+          "q": 400,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "in blokjes"
+        },
+        {
+          "n": "tomatenblokjes",
+          "q": 2,
+          "u": "blik",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 70,
+          "u": "g",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "rode wijn",
+          "q": 200,
+          "u": "ml",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "sap en rasp"
+        },
+        {
+          "n": "peterselie",
+          "q": 1,
+          "u": "bosje",
+          "a": "Groente & fruit",
+          "x": "steeltjes en blad apart gesneden"
+        },
+        {
+          "n": "Parmezaanse kaas",
+          "q": null,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "voor erover"
+        },
+        {
+          "n": "olijfolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Bak de chorizo uit in een beetje olijfolie en schenk een deel van het vet weg.",
+        "Bak de peterseliesteeltjes en tomatenpuree kort mee.",
+        "Blus af met de rode wijn en laat de alcohol verdampen. Voeg de tomaten toe en laat een paar minuten pruttelen.",
+        "Kook de gnocchi in water met zout tot ze boven komen drijven.",
+        "Schep de gnocchi met een beetje kookvocht door de saus en breng op smaak met citroensap.",
+        "Serveer met Parmezaan, citroenrasp en peterselie."
+      ],
+      "vega": false
+    },
+    {
+      "id": "orzo-kip-chorizo-oven",
+      "naam": "Orzo uit de oven met kip en chorizo",
+      "beschrijving": "Alles in één schaal de oven in: orzo, kip, chorizo, tomaat en roomkaas.",
+      "keuken": "Italiaans",
+      "tijd": 60,
+      "personen": 5,
+      "foto": "foto/orzo-kip-chorizo-oven.jpg",
+      "fotoBron": "@adamhoad_coaching (Instagram)",
+      "bron": "Instagram – @adamhoad_coaching",
+      "ingredienten": [
+        {
+          "n": "orzo",
+          "q": 250,
+          "u": "g",
+          "a": "Pasta, rijst & granen"
+        },
+        {
+          "n": "kipfilet",
+          "q": 500,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "in blokjes"
+        },
+        {
+          "n": "chorizo",
+          "q": 100,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "in blokjes"
+        },
+        {
+          "n": "roomkaas",
+          "q": 150,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "rode paprika",
+          "mv": "rode paprika's",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in stukjes"
+        },
+        {
+          "n": "cherrytomaten",
+          "q": 200,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "gehalveerd"
+        },
+        {
+          "n": "spinazie",
+          "q": 100,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "paprikapoeder",
+          "q": 2,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "bouillon",
+          "q": 500,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "kippenbouillon"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 180 °C.",
+        "Doe alles samen in een ovenschaal en meng goed.",
+        "Dek de schaal af en zet 50 minuten in de oven.",
+        "Schep goed om en controleer of de kip gaar is."
+      ],
+      "vega": false
+    },
+    {
+      "id": "rode-linzenstoof-spinazie",
+      "naam": "Rodelinzenstoof met spinazie",
+      "beschrijving": "Goedkope en vullende stoof met rode linzen, wortel en veel spinazie.",
+      "keuken": "Fusion",
+      "tijd": 30,
+      "tijdNotitie": "tijd en stappen aangevuld, het bericht noemt ze niet",
+      "personen": 4,
+      "foto": "foto/rode-linzenstoof-spinazie.jpg",
+      "fotoBron": "@donnyroelvink (Instagram)",
+      "bron": "Instagram – @donnyroelvink",
+      "ingredienten": [
+        {
+          "n": "rode linzen",
+          "q": 300,
+          "u": "g",
+          "a": "Pasta, rijst & granen"
+        },
+        {
+          "n": "winterpeen",
+          "mv": "winterpenen",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in plakjes"
+        },
+        {
+          "n": "rode ui",
+          "mv": "rode uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gesnipperd"
+        },
+        {
+          "n": "tomatenblokjes",
+          "q": 1,
+          "u": "blik",
+          "a": "Blik & potten",
+          "x": "pak van 400 g"
+        },
+        {
+          "n": "bouillonblokje",
+          "mv": "bouillonblokjes",
+          "q": 2,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "x": "groente",
+          "heel": true
+        },
+        {
+          "n": "water",
+          "q": 800,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "hoeveelheid geschat",
+          "geenBoodschap": true
+        },
+        {
+          "n": "spinazie",
+          "q": 400,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "diepvries"
+        },
+        {
+          "n": "peterselie",
+          "q": 1,
+          "u": "bosje",
+          "a": "Groente & fruit",
+          "x": "gehakt"
+        },
+        {
+          "n": "olie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Fruit de rode ui en winterpeen een paar minuten in een beetje olie.",
+        "Voeg de afgespoelde linzen, tomatenblokjes, bouillonblokjes en het water toe en breng aan de kook.",
+        "Laat ongeveer 15 minuten zachtjes koken, tot de linzen gaar zijn. Roer af en toe en voeg water toe als het te droog wordt.",
+        "Roer de spinazie erdoor en laat die in ongeveer 5 minuten warm worden.",
+        "Breng op smaak met zout en peper en strooi de peterselie erover."
+      ],
+      "vega": true
+    },
+    {
+      "id": "broodje-pulled-chicken",
+      "naam": "Broodje pulled chicken",
+      "beschrijving": "Zacht gestoofde kip op een geroosterd broodje met zure room, cheddar en jalapeño.",
+      "keuken": "Amerikaans",
+      "tijd": 120,
+      "tijdNotitie": "waarvan 1½ uur sudderen",
+      "personen": 6,
+      "personenNotitie": "6 tot 8 broodjes",
+      "foto": "foto/broodje-pulled-chicken.jpg",
+      "fotoBron": "@lynnvandevorst (Instagram)",
+      "bron": "Instagram – @lynnvandevorst",
+      "ingredienten": [
+        {
+          "n": "kippendijfilet",
+          "q": 700,
+          "u": "g",
+          "a": "Vlees & vis"
+        },
+        {
+          "n": "paprikapoeder",
+          "q": 2,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "gerookt paprikapoeder",
+          "q": 2,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "uienpoeder",
+          "q": 2,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "knoflookpoeder",
+          "q": 2,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "chilivlokken",
+          "q": 0.5,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 70,
+          "u": "g",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "bloem",
+          "q": 2,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "bouillon",
+          "q": 1000,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "kippenbouillon"
+        },
+        {
+          "n": "worcestersaus",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "suiker",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zacht broodje",
+          "mv": "zachte broodjes",
+          "q": 6,
+          "u": "",
+          "a": "Brood & wraps",
+          "x": "6 à 8 stuks",
+          "heel": true
+        },
+        {
+          "n": "zure room",
+          "q": null,
+          "u": "",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "sriracha",
+          "q": null,
+          "u": "",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "cheddar",
+          "q": null,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "geraspt"
+        },
+        {
+          "n": "jalapeño",
+          "q": null,
+          "u": "",
+          "a": "Blik & potten",
+          "x": "uit pot"
+        },
+        {
+          "n": "koriander",
+          "q": null,
+          "u": "",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "zonnebloemolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Bestrooi de kip met zout en peper en braad aan beide kanten goudbruin in een braadpan met zonnebloemolie. Schep eruit.",
+        "Bak de kruiden en tomatenpuree kort in dezelfde pan. Voeg de bloem toe en roer 2–3 minuten.",
+        "Schenk de bouillon erbij en klop tot een gladde saus. Roer de suiker en worcestersaus erdoor.",
+        "Leg de kip terug en laat met de deksel op de pan 1,5 uur op laag vuur sudderen, tot hij uit elkaar valt. Roer regelmatig en schraap over de bodem.",
+        "Rooster de broodjes en beleg ze met zure room, sriracha, kip, cheddar, jalapeño en koriander."
+      ],
+      "vega": false
+    },
+    {
+      "id": "burritos-chicken-tikka",
+      "naam": "Burrito's met chicken tikka masala",
+      "beschrijving": "Voorraadje burrito's met romige kip tikka masala en rijst, goed in te vriezen.",
+      "keuken": "Fusion",
+      "tijd": 100,
+      "tijdNotitie": "tijd geschat, zonder extra marineren",
+      "personen": 11,
+      "personenNotitie": "11 burrito's",
+      "foto": "foto/burritos-chicken-tikka.jpg",
+      "fotoBron": "@stealth_health_life (Instagram)",
+      "bron": "Instagram – @stealth_health_life",
+      "ingredienten": [
+        {
+          "n": "gerookt paprikapoeder",
+          "q": 3,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "komijnpoeder",
+          "q": 2,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "garam masala",
+          "q": 1,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "korianderpoeder",
+          "q": 1,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "kurkuma",
+          "q": 1,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "cayennepeper",
+          "q": 1,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "kipfilet",
+          "q": 1360,
+          "u": "g",
+          "a": "Vlees & vis"
+        },
+        {
+          "n": "yoghurt",
+          "q": 240,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "voor de marinade"
+        },
+        {
+          "n": "knoflook",
+          "q": 4,
+          "u": "el",
+          "a": "Groente & fruit",
+          "x": "fijngehakt, 2 voor de marinade, 2 voor de saus"
+        },
+        {
+          "n": "gember",
+          "q": 4,
+          "u": "el",
+          "a": "Groente & fruit",
+          "x": "geraspt, 2 voor de marinade, 2 voor de saus"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 3,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "sap, 2 voor de marinade, 1 voor de dip"
+        },
+        {
+          "n": "zout",
+          "q": 2,
+          "u": "el",
+          "a": "Voorraadkast",
+          "x": "voor de marinade"
+        },
+        {
+          "n": "boter",
+          "q": 45,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "30 g om in te bakken, 15 g voor de saus"
+        },
+        {
+          "n": "ui",
+          "mv": "uien",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gesnipperd"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 4,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "tomatenblokjes",
+          "q": 1,
+          "u": "blik",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "water",
+          "q": 150,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "koriander",
+          "q": 1,
+          "u": "bosje",
+          "a": "Groente & fruit",
+          "x": "gehakt"
+        },
+        {
+          "n": "Griekse yoghurt",
+          "q": 800,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "mager, 200 g voor de saus, 600 g voor de dip"
+        },
+        {
+          "n": "rijst",
+          "q": 200,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "basmati"
+        },
+        {
+          "n": "bouillon",
+          "q": 350,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "kippenbouillon, voor de rijst"
+        },
+        {
+          "n": "wrap",
+          "mv": "wraps",
+          "q": 11,
+          "u": "",
+          "a": "Brood & wraps",
+          "x": "grote tortilla's",
+          "heel": true
+        },
+        {
+          "n": "melk",
+          "q": 80,
+          "u": "ml",
+          "a": "Zuivel & eieren",
+          "x": "voor de dip"
+        },
+        {
+          "n": "honing",
+          "q": 15,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "voor de dip"
+        },
+        {
+          "n": "bieslook",
+          "q": null,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "voor de dip"
+        }
+      ],
+      "stappen": [
+        "Meng het paprikapoeder, de komijn, garam masala, het korianderpoeder, de kurkuma en cayennepeper.",
+        "Marineer de kip in de yoghurt met de helft van de knoflook en gember, het sap van 2 citroenen, het zout en de helft van het kruidenmengsel.",
+        "Bak de ui in 30 g boter op hoog vuur tot hij begint te kleuren. Bak de rest van de knoflook en gember 3–4 minuten mee.",
+        "Bak de tomatenpuree en de rest van de kruiden 1 minuut mee. Voeg de tomatenblokjes, het water en een hand koriander toe, laat 10–15 minuten pruttelen en pureer glad.",
+        "Roer 200 g Griekse yoghurt, 15 g boter en nog een hand koriander door de saus.",
+        "Kook de rijst gaar in de bouillon.",
+        "Gril of bak de kip ongeveer 10 minuten en snijd in blokjes. Laat met de deksel op de pan nog 15–20 minuten in de saus garen.",
+        "Meng de kip met de rijst en zet 20 minuten in de koelkast, dan rolt het makkelijker. Vul de wraps en rol ze strak op.",
+        "Meng voor de dip 600 g Griekse yoghurt met het sap van 1 citroen, de melk, honing en bieslook.",
+        "Bak de burrito's krokant in een pan, of vries ze in. Uit de vriezer: 2 minuten in de magnetron en dan 6–8 minuten in de airfryer op 190 °C."
+      ],
+      "vega": false
+    },
+    {
+      "id": "sticky-gochujang-kip",
+      "naam": "Kleverige gochujang-kip",
+      "beschrijving": "Krokante kipreepjes in een zoetpittige saus met rijst en bimi.",
+      "keuken": "Aziatisch",
+      "tijd": 30,
+      "tijdNotitie": "tijd geschat",
+      "personen": 2,
+      "foto": "foto/sticky-gochujang-kip.jpg",
+      "fotoBron": "@lynnvandevorst (Instagram)",
+      "bron": "Instagram – @lynnvandevorst",
+      "ingredienten": [
+        {
+          "n": "kippendijfilet",
+          "q": 400,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "in reepjes"
+        },
+        {
+          "n": "gochujang",
+          "q": 1,
+          "u": "tl",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "bloem",
+          "q": 100,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "sesamolie",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "knoflook",
+          "q": 2,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "geraspt"
+        },
+        {
+          "n": "gemberwortel",
+          "q": 2,
+          "u": "cm",
+          "a": "Groente & fruit",
+          "x": "geraspt"
+        },
+        {
+          "n": "sojasaus",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "tomatenpuree",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "honing",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "water",
+          "q": 60,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "bosui",
+          "mv": "bosuien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in ringetjes"
+        },
+        {
+          "n": "sesamzaad",
+          "q": null,
+          "u": "",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "rijst",
+          "q": 150,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "voor erbij, hoeveelheid geschat"
+        },
+        {
+          "n": "bimi",
+          "q": 200,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "voor erbij, hoeveelheid geschat"
+        },
+        {
+          "n": "olijfolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zonnebloemolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Kook de rijst volgens de verpakking.",
+        "Meng de kip met de gochujang, een beetje olijfolie, zout en peper. Wentel de reepjes daarna door de bloem.",
+        "Bak de kip in zonnebloemolie op middelhoog vuur in 8–10 minuten goudbruin.",
+        "Kook of stoom de bimi ongeveer 4 minuten.",
+        "Verwarm de sesamolie in een steelpan met de knoflook, gember, sojasaus, tomatenpuree, honing en het water. Breng kort aan de kook.",
+        "Schep de saus door de kip en maak af met bosui en sesamzaad. Serveer met de rijst en bimi."
+      ],
+      "vega": false
+    },
+    {
+      "id": "gochujang-noedels",
+      "naam": "Gochujang-noedels",
+      "beschrijving": "Snelle noedels in een zoetpittige botersaus met knoflook en bosui.",
+      "keuken": "Aziatisch",
+      "tijd": 15,
+      "tijdNotitie": "stappen aangevuld, het bericht noemt ze niet",
+      "personen": 1,
+      "personenNotitie": "1 persoon",
+      "foto": "foto/gochujang-noedels.jpg",
+      "fotoBron": "@lekkerseb (Instagram)",
+      "bron": "Instagram – @lekkerseb",
+      "ingredienten": [
+        {
+          "n": "noedels",
+          "q": 100,
+          "u": "g",
+          "a": "Pasta, rijst & granen"
+        },
+        {
+          "n": "boter",
+          "q": 1,
+          "u": "el",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "knoflook",
+          "q": 3,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "fijngehakt"
+        },
+        {
+          "n": "bosui",
+          "mv": "bosuien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "dungesneden"
+        },
+        {
+          "n": "gochujang",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "honing",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "rijstazijn",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Kook de noedels volgens de verpakking en bewaar een kopje kookvocht.",
+        "Smelt de boter in een koekenpan en bak de knoflook en het wit van de bosui zachtjes, ongeveer 2 minuten.",
+        "Roer de gochujang, honing en rijstazijn erdoor met een scheut kookvocht en laat kort inkoken.",
+        "Schep de noedels door de saus tot ze glanzen en strooi de rest van de bosui erover."
+      ],
+      "vega": true
+    },
+    {
+      "id": "orzo-chorizo-burrata",
+      "naam": "Orzo met chorizo, spinazie en burrata",
+      "beschrijving": "Orzo in tomatensaus met chorizo en basilicum, met een bol burrata erop.",
+      "keuken": "Italiaans",
+      "tijd": 25,
+      "tijdNotitie": "tijd geschat",
+      "personen": 2,
+      "foto": "foto/orzo-chorizo-burrata.jpg",
+      "fotoBron": "@lynnvandevorst (Instagram)",
+      "bron": "Instagram – @lynnvandevorst",
+      "ingredienten": [
+        {
+          "n": "chorizo",
+          "q": 50,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "zonder vel, in blokjes"
+        },
+        {
+          "n": "sjalot",
+          "mv": "sjalotten",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gesnipperd"
+        },
+        {
+          "n": "tomatenpolpa",
+          "q": 400,
+          "u": "ml",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "cherrytomaten",
+          "q": 200,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "spinazie",
+          "q": 80,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "grof gehakt"
+        },
+        {
+          "n": "basilicum",
+          "q": 20,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "blad en steel, gehakt"
+        },
+        {
+          "n": "orzo",
+          "q": 150,
+          "u": "g",
+          "a": "Pasta, rijst & granen"
+        },
+        {
+          "n": "Parmezaanse kaas",
+          "q": 20,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "geraspt"
+        },
+        {
+          "n": "burrata",
+          "mv": "burrata's",
+          "q": 1,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "heel": true
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 0.25,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "rasp"
+        },
+        {
+          "n": "olijfolie",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Bak de chorizo in een ruime pan, zo nodig met een beetje olijfolie. Fruit de sjalot mee.",
+        "Voeg de tomatenpolpa en tomaten toe en laat zachtjes koken.",
+        "Kook ondertussen de orzo beetgaar in een andere pan.",
+        "Laat de spinazie en het basilicum in de saus slinken en roer de Parmezaan erdoor.",
+        "Schep de orzo door de saus en serveer met burrata, citroenrasp, zwarte peper en olijfolie."
+      ],
+      "vega": false
+    },
+    {
+      "id": "orzo-avocadosaus",
+      "naam": "Orzo in romige avocadosaus",
+      "beschrijving": "Groene orzo met avocado, prei, doperwten en limabonen.",
+      "keuken": "Italiaans",
+      "tijd": 15,
+      "personen": 4,
+      "foto": "foto/orzo-avocadosaus.jpg",
+      "fotoBron": "@lennaomrani (Instagram)",
+      "bron": "Instagram – @lennaomrani",
+      "ingredienten": [
+        {
+          "n": "spinazie",
+          "q": 1,
+          "u": "hand",
+          "a": "Groente & fruit",
+          "x": "voor de saus"
+        },
+        {
+          "n": "avocado",
+          "mv": "avocado's",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "voor de saus"
+        },
+        {
+          "n": "basilicum",
+          "q": 1,
+          "u": "hand",
+          "a": "Groente & fruit",
+          "x": "voor de saus"
+        },
+        {
+          "n": "melk",
+          "q": 200,
+          "u": "ml",
+          "a": "Zuivel & eieren",
+          "x": "plantaardig, voor de saus"
+        },
+        {
+          "n": "olijfolie",
+          "q": 2,
+          "u": "el",
+          "a": "Voorraadkast",
+          "x": "voor de saus, plus extra om te bakken"
+        },
+        {
+          "n": "ui",
+          "mv": "uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gesnipperd"
+        },
+        {
+          "n": "knoflook",
+          "q": 2,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "fijngehakt"
+        },
+        {
+          "n": "prei",
+          "mv": "preien",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in ringen"
+        },
+        {
+          "n": "orzo",
+          "q": 250,
+          "u": "g",
+          "a": "Pasta, rijst & granen"
+        },
+        {
+          "n": "bouillon",
+          "q": 500,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "groentebouillon, hoeveelheid geschat"
+        },
+        {
+          "n": "doperwten",
+          "q": 150,
+          "u": "g",
+          "a": "Groente & fruit"
+        },
+        {
+          "n": "limabonen",
+          "q": 1,
+          "u": "blik",
+          "a": "Blik & potten",
+          "x": "265 g uitgelekt"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 0.5,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "sap en rasp, naar keuze"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Pureer de spinazie, avocado, het basilicum, 2 el olijfolie, een snuf zout en de melk tot een gladde saus.",
+        "Fruit de ui en knoflook in een grote pan met olijfolie. Bak de prei een paar minuten mee tot hij zacht is.",
+        "Voeg de orzo en avocadosaus toe en schenk er bouillon bij tot de dikte die je lekker vindt. Laat 7–8 minuten zachtjes koken en roer regelmatig.",
+        "Warm de doperwten en limabonen de laatste 3 minuten mee.",
+        "Breng op smaak met citroen, zout en peper en serveer meteen."
+      ],
+      "vega": true
+    },
+    {
+      "id": "geglaceerde-wortels",
+      "naam": "Geglaceerde wortels met steranijs",
+      "beschrijving": "Glanzende bospeen in boter en suiker, als bijgerecht.",
+      "keuken": "Hapjes",
+      "tijd": 25,
+      "tijdNotitie": "tijd en stappen aangevuld, het bericht noemt ze niet",
+      "personen": 4,
+      "personenNotitie": "4 personen, als bijgerecht (geschat)",
+      "foto": "foto/geglaceerde-wortels.jpg",
+      "fotoBron": "@adambyatt (Instagram)",
+      "bron": "Instagram – @adambyatt",
+      "ingredienten": [
+        {
+          "n": "bospeen",
+          "mv": "bospenen",
+          "q": 18,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "15 à 20 stuks, geschild, ongeveer even groot",
+          "heel": true
+        },
+        {
+          "n": "water",
+          "q": 200,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "zeezout",
+          "q": 10,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "suiker",
+          "q": 50,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "boter",
+          "q": 50,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "steranijs",
+          "mv": "steranijs",
+          "q": 3,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "heel": true
+        }
+      ],
+      "stappen": [
+        "Leg de wortels naast elkaar in een brede pan met het water, zout, de suiker, boter en steranijs.",
+        "Breng aan de kook en laat ongeveer 12 minuten zachtjes koken, tot de wortels bijna gaar zijn.",
+        "Zet het vuur hoger en laat het vocht inkoken tot een glanzend laagje. Schud de pan af en toe.",
+        "Haal de steranijs eruit en serveer meteen."
+      ],
+      "vega": true
+    },
+    {
+      "id": "kerstboom-bladerdeeghapjes",
+      "naam": "Kerstboompjes van bladerdeeg",
+      "beschrijving": "Borrelhapje van bladerdeeg met ham, kaas en kruidenroomkaas.",
+      "keuken": "Hapjes",
+      "tijd": 35,
+      "tijdNotitie": "tijd geschat",
+      "personen": 10,
+      "personenNotitie": "10 stuks",
+      "foto": "foto/kerstboom-bladerdeeghapjes.jpg",
+      "fotoBron": "@annabellas.nl (Instagram)",
+      "bron": "Instagram – @annabellas.nl",
+      "ingredienten": [
+        {
+          "n": "rol bladerdeeg",
+          "mv": "rollen bladerdeeg",
+          "q": 2,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "heel": true
+        },
+        {
+          "n": "roomkaas",
+          "q": 200,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "met kruiden"
+        },
+        {
+          "n": "plak kaas",
+          "mv": "plakken kaas",
+          "q": 5,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "heel": true
+        },
+        {
+          "n": "plak ham",
+          "mv": "plakken ham",
+          "q": 6,
+          "u": "",
+          "a": "Vlees & vis",
+          "heel": true
+        },
+        {
+          "n": "kruidenboter",
+          "q": 50,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "gesmolten, hoeveelheid geschat"
+        },
+        {
+          "n": "dik stuk kaas",
+          "mv": "dikke stukken kaas",
+          "q": 1,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "voor de sterretjes",
+          "heel": true
+        },
+        {
+          "n": "satéprikker",
+          "mv": "satéprikkers",
+          "q": 10,
+          "u": "",
+          "a": "Voorraadkast",
+          "heel": true
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 200 °C.",
+        "Rol 1 vel bladerdeeg uit, besmeer met de roomkaas en verdeel de plakken kaas en ham erover. Leg het tweede vel erop en druk licht aan.",
+        "Snijd in 10 repen. Vouw elke reep zigzag tot een kerstboom en steek er een satéprikker door.",
+        "Bak 15–18 minuten goudbruin.",
+        "Bestrijk de warme boompjes met kruidenboter. Steek sterretjes uit het stuk kaas en zet die bovenop."
+      ],
+      "vega": false
+    },
+    {
+      "id": "gochujang-bloemkool",
+      "naam": "Gochujang-bloemkoolhapjes",
+      "beschrijving": "Krokante bloemkool in een zoetpittige saus, als borrelhap of met rijst.",
+      "keuken": "Hapjes",
+      "tijd": 45,
+      "tijdNotitie": "tijd en stappen aangevuld, het bericht noemt ze niet",
+      "personen": 2,
+      "personenNotitie": "2 personen (geschat)",
+      "foto": "foto/gochujang-bloemkool.jpg",
+      "fotoBron": "@lekkerseb (Instagram)",
+      "bron": "Instagram – @lekkerseb",
+      "ingredienten": [
+        {
+          "n": "bloemkool",
+          "mv": "bloemkolen",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in roosjes"
+        },
+        {
+          "n": "bloem",
+          "q": 150,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "water",
+          "q": 225,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "sojasaus",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "panko",
+          "q": 45,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "gochujang",
+          "q": 75,
+          "u": "g",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "honing",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "rijstazijn",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "sesamolie",
+          "q": 1,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "knoflook",
+          "q": 4,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "geraspt"
+        },
+        {
+          "n": "gember",
+          "q": 1,
+          "u": "el",
+          "a": "Groente & fruit",
+          "x": "geraspt"
+        },
+        {
+          "n": "bosui",
+          "mv": "bosuien",
+          "q": 2,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "in ringetjes"
+        },
+        {
+          "n": "sesamzaad",
+          "q": null,
+          "u": "",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "rijst",
+          "q": 150,
+          "u": "g",
+          "a": "Pasta, rijst & granen",
+          "x": "naar keuze, hoeveelheid geschat"
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 220 °C.",
+        "Klop de bloem, het water en de sojasaus tot een glad beslag. Haal de bloemkool erdoor en bestrooi met de panko.",
+        "Leg de roosjes los van elkaar op een bakplaat met bakpapier en bak ongeveer 25 minuten, tot ze krokant zijn. Keer halverwege.",
+        "Verwarm de gochujang, honing, rijstazijn, sesamolie, knoflook en gember kort in een pannetje.",
+        "Schep de bloemkool door de saus en maak af met bosui en sesamzaad. Lekker met rijst."
+      ],
+      "vega": true
+    },
+    {
+      "id": "spicy-bloemkoolwings",
+      "naam": "Pittige bloemkoolwings",
+      "beschrijving": "Geroosterde bloemkool in een plakkerige saus van soja en ahornsiroop.",
+      "keuken": "Hapjes",
+      "tijd": 40,
+      "tijdNotitie": "tijd geschat",
+      "personen": 2,
+      "foto": "foto/spicy-bloemkoolwings.jpg",
+      "fotoBron": "@destenythefoodie (Instagram)",
+      "bron": "Instagram – @destenythefoodie",
+      "ingredienten": [
+        {
+          "n": "bloemkool",
+          "q": 450,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "in roosjes"
+        },
+        {
+          "n": "bloem",
+          "q": 80,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "75 g voor het beslag, 5 g voor de saus"
+        },
+        {
+          "n": "paprikapoeder",
+          "q": 1,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "knoflookpoeder",
+          "q": 1,
+          "u": "tl",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "water",
+          "q": 150,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "125 ml voor het beslag, 25 ml voor de saus",
+          "geenBoodschap": true
+        },
+        {
+          "n": "olijfolie",
+          "q": 1,
+          "u": "tl",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "knoflook",
+          "q": 1,
+          "u": "teen",
+          "a": "Groente & fruit",
+          "x": "geperst"
+        },
+        {
+          "n": "gemberpoeder",
+          "q": 0.5,
+          "u": "el",
+          "a": "Kruiden & specerijen"
+        },
+        {
+          "n": "sojasaus",
+          "q": 2,
+          "u": "el",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "ahornsiroop",
+          "q": 65,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "x": "of honing"
+        },
+        {
+          "n": "rijstazijn",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "sriracha",
+          "q": null,
+          "u": "",
+          "a": "Blik & potten",
+          "x": "scheut"
+        },
+        {
+          "n": "sesamzaad",
+          "q": null,
+          "u": "",
+          "a": "Kruiden & specerijen",
+          "x": "voor erover"
+        },
+        {
+          "n": "bosui",
+          "mv": "bosuien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "voor erover"
+        },
+        {
+          "n": "zout en zwarte peper",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Verwarm de oven voor op 200 °C.",
+        "Klop 75 g bloem met het paprikapoeder, knoflookpoeder, zout, peper en 125 ml water tot een beslag. Schep de bloemkool erdoor.",
+        "Rooster de bloemkool 20–25 minuten op een bakplaat met bakpapier.",
+        "Bak de knoflook en het gemberpoeder 2 minuten in de olijfolie en roer de rest van de bloem erdoor.",
+        "Voeg de sojasaus, ahornsiroop, rijstazijn, sriracha en 25 ml water toe en laat even pruttelen.",
+        "Schep de bloemkool door de saus en strooi sesamzaad en bosui erover."
+      ],
+      "vega": true
+    },
+    {
+      "id": "pan-pitas-pesto-kaas",
+      "naam": "Pan-pita's met pesto en kaas",
+      "beschrijving": "Zachte broodjes uit de koekenpan, gevuld met pesto en gesmolten kaas.",
+      "keuken": "Hapjes",
+      "tijd": 90,
+      "tijdNotitie": "waarvan 1 uur rusten",
+      "personen": 8,
+      "personenNotitie": "8 stuks",
+      "foto": "foto/pan-pitas-pesto-kaas.jpg",
+      "fotoBron": "@veggilaine (Instagram)",
+      "bron": "Instagram – @veggilaine",
+      "ingredienten": [
+        {
+          "n": "zelfrijzend bakmeel",
+          "q": 250,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "yoghurt",
+          "q": 180,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "plantaardig kan ook"
+        },
+        {
+          "n": "zout",
+          "q": 5,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "olijfolie",
+          "q": 1,
+          "u": "el",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "geraspte kaas",
+          "q": 100,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "pesto",
+          "q": 8,
+          "u": "tl",
+          "a": "Blik & potten"
+        }
+      ],
+      "stappen": [
+        "Meng het bakmeel met de yoghurt en het zout en kneed tot een stevige bal. Besprenkel met de olijfolie en laat 30 minuten rusten op kamertemperatuur.",
+        "Verdeel in 8 stukken en rol er met natte handen balletjes van. Laat afgedekt weer 30 minuten rusten.",
+        "Druk elk balletje plat. Leg in het midden een theelepel pesto en wat kaas en houd de rand vrij.",
+        "Vouw de randen naar binnen, druk goed dicht en druk de pita voorzichtig plat.",
+        "Bak de pita's in een droge koekenpan op middelhoog vuur in een paar minuten per kant goudbruin."
+      ],
+      "vega": true
+    },
+    {
+      "id": "nachos-airfryer",
+      "naam": "Grote schaal nacho's uit de airfryer",
+      "beschrijving": "Nacho's in laagjes met gehakt, zwarte bonen, kaas en guacamole.",
+      "keuken": "Hapjes",
+      "tijd": 30,
+      "tijdNotitie": "tijd en stappen aangevuld, het bericht noemt alleen de lagen",
+      "personen": 6,
+      "personenNotitie": "6 personen (geschat)",
+      "foto": "foto/nachos-airfryer.jpg",
+      "fotoBron": "@thejoshelkin (Instagram)",
+      "bron": "Instagram – @thejoshelkin",
+      "ingredienten": [
+        {
+          "n": "zak Doritos",
+          "mv": "zakken Doritos",
+          "q": 2,
+          "u": "",
+          "a": "Voorraadkast",
+          "x": "smaak naar keuze",
+          "heel": true
+        },
+        {
+          "n": "salsa verde",
+          "q": 480,
+          "u": "ml",
+          "a": "Blik & potten"
+        },
+        {
+          "n": "gehakt",
+          "q": 450,
+          "u": "g",
+          "a": "Vlees & vis",
+          "x": "rundergehakt"
+        },
+        {
+          "n": "tacokruiden",
+          "q": 2,
+          "u": "el",
+          "a": "Kruiden & specerijen",
+          "x": "hoeveelheid geschat"
+        },
+        {
+          "n": "zwarte bonen",
+          "q": 170,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "uit blik"
+        },
+        {
+          "n": "geraspte kaas",
+          "q": 400,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "mix"
+        },
+        {
+          "n": "jalapeño",
+          "q": 100,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "uit pot"
+        },
+        {
+          "n": "jalapeñopeper",
+          "mv": "jalapeñopepers",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "vers, in ringetjes"
+        },
+        {
+          "n": "ui",
+          "mv": "uien",
+          "q": 1,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "gesnipperd"
+        },
+        {
+          "n": "zure room",
+          "q": 120,
+          "u": "ml",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "pico de gallo",
+          "q": 240,
+          "u": "g",
+          "a": "Groente & fruit",
+          "x": "of tomatensalsa"
+        },
+        {
+          "n": "guacamole",
+          "q": 240,
+          "u": "g",
+          "a": "Groente & fruit"
+        }
+      ],
+      "stappen": [
+        "Bak het gehakt rul met de tacokruiden.",
+        "Leg een laag Doritos in een ovenvaste schaal die in de airfryer past. Verdeel er een deel van de salsa verde, het gehakt, de bonen, kaas, jalapeño en ui over.",
+        "Herhaal de lagen tot de schaal vol is en eindig met kaas.",
+        "Bak ongeveer 6 minuten in de airfryer op 180 °C, tot de kaas gesmolten is. In de oven kan ook.",
+        "Maak af met zure room, pico de gallo en guacamole."
+      ],
+      "vega": false
+    },
+    {
+      "id": "chocolademousse",
+      "naam": "Chocolademousse",
+      "beschrijving": "Luchtige mousse van pure chocolade, zonder gelatine.",
+      "keuken": "Zoet",
+      "tijd": 30,
+      "tijdNotitie": "tijd geschat, daarna opstijven in de koelkast",
+      "personen": 8,
+      "personenNotitie": "8 glaasjes (geschat)",
+      "foto": "foto/chocolademousse.jpg",
+      "fotoBron": "@rudolphvanveen_official (Instagram)",
+      "bron": "Instagram – @rudolphvanveen_official",
+      "ingredienten": [
+        {
+          "n": "melk",
+          "q": 150,
+          "u": "ml",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "ei",
+          "mv": "eieren",
+          "q": 4,
+          "u": "",
+          "a": "Zuivel & eieren",
+          "x": "alleen de dooiers",
+          "heel": true
+        },
+        {
+          "n": "suiker",
+          "q": 40,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "pure chocolade",
+          "q": 240,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "in stukjes"
+        },
+        {
+          "n": "slagroom",
+          "q": 500,
+          "u": "ml",
+          "a": "Zuivel & eieren"
+        }
+      ],
+      "stappen": [
+        "Verwarm de melk. Roer de eidooiers los met de suiker en schenk de warme melk er al roerend bij.",
+        "Doe alles terug in de pan en verwarm al roerend tot 80 °C. Laat het niet koken.",
+        "Schenk over de chocolade, wacht even en roer tot een gladde, glanzende crème. Laat afkoelen tot ongeveer 35 °C.",
+        "Klop de slagroom luchtig. Roer eerst een derde door de chocolade en spatel daarna rustig de rest erdoor.",
+        "Verdeel over glaasjes en laat opstijven in de koelkast."
+      ],
+      "vega": true
+    },
+    {
+      "id": "lemon-posset",
+      "naam": "Lemon posset",
+      "beschrijving": "Fris citroentoetje van room, geserveerd in uitgeholde citroenen.",
+      "keuken": "Zoet",
+      "tijd": 20,
+      "tijdNotitie": "daarna minstens 4 uur opstijven",
+      "personen": 6,
+      "personenNotitie": "6 tot 8 personen",
+      "foto": "foto/lemon-posset.jpg",
+      "fotoBron": "@patisjanne (Instagram)",
+      "bron": "Instagram – @patisjanne",
+      "ingredienten": [
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 4,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "3 à 4 grote, biologisch, in de lengte gehalveerd",
+          "heel": true
+        },
+        {
+          "n": "slagroom",
+          "q": 250,
+          "u": "ml",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "suiker",
+          "q": 70,
+          "u": "g",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "vanille-extract",
+          "q": 1,
+          "u": "tl",
+          "a": "Voorraadkast",
+          "x": "naar keuze"
+        }
+      ],
+      "stappen": [
+        "Rasp de schil van 1 citroen. Hol de citroenen uit zonder het wit mee te nemen en pers er 60 ml sap uit.",
+        "Verwarm de slagroom met de suiker, citroenrasp en vanille. Laat 3 minuten zachtjes pruttelen, maar niet doorkoken.",
+        "Haal van het vuur, roer het citroensap erdoor en zeef de rasp eruit.",
+        "Schenk in de uitgeholde citroenen en laat minstens 4 uur opstijven in de koelkast."
+      ],
+      "vega": true
+    },
+    {
+      "id": "pistache-cheesecake-taart",
+      "naam": "Pistachecheesecake met witte chocolade",
+      "beschrijving": "Grote cheesecake zonder oven, met een bodem van speculoos en een laag pistache.",
+      "keuken": "Zoet",
+      "tijd": 40,
+      "tijdNotitie": "daarna minstens 4 uur opstijven",
+      "personen": 12,
+      "personenNotitie": "1 taart, ongeveer 12 punten (geschat)",
+      "foto": "foto/pistache-cheesecake-taart.jpg",
+      "fotoBron": "@patisjanne (Instagram)",
+      "bron": "Instagram – @patisjanne",
+      "ingredienten": [
+        {
+          "n": "speculoos",
+          "q": 250,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "fijngemalen"
+        },
+        {
+          "n": "boter",
+          "q": 80,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "gesmolten"
+        },
+        {
+          "n": "roomkaas",
+          "q": 400,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "slagroom",
+          "q": 250,
+          "u": "ml",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "witte chocolade",
+          "q": 290,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "250 g voor de vulling, 40 g voor erover"
+        },
+        {
+          "n": "pistachespread",
+          "q": 240,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "120 g voor de vulling, 120 g voor erover"
+        },
+        {
+          "n": "zonnebloemolie",
+          "q": 1,
+          "u": "tl",
+          "a": "Voorraadkast"
+        },
+        {
+          "n": "pistachenoten",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast",
+          "x": "gehakt, naar keuze"
+        }
+      ],
+      "stappen": [
+        "Meng de koekkruimels met de boter, druk stevig aan in een springvorm en zet in de koelkast.",
+        "Smelt 250 g witte chocolade au bain-marie en laat iets afkoelen.",
+        "Klop de roomkaas glad met de gesmolten chocolade en 120 g pistachespread.",
+        "Klop de slagroom stijf en spatel die erdoor. Verdeel over de bodem, strijk glad en zet minstens 2 uur in de koelkast.",
+        "Smelt 120 g pistachespread met 40 g witte chocolade en de olie. Schenk over de cheesecake en strijk glad.",
+        "Laat nog minstens 2 uur opstijven en maak af met pistachenoten."
+      ],
+      "vega": true
+    },
+    {
+      "id": "biscoff-cheesecake",
+      "naam": "Biscoffcheesecake",
+      "beschrijving": "Cheesecake zonder oven met speculoospasta en witte chocolade.",
+      "keuken": "Zoet",
+      "tijd": 35,
+      "tijdNotitie": "daarna minstens 4 uur opstijven",
+      "personen": 12,
+      "personenNotitie": "1 taart, ongeveer 12 punten (geschat)",
+      "foto": "foto/biscoff-cheesecake.jpg",
+      "fotoBron": "@patisjanne (Instagram)",
+      "bron": "Instagram – @patisjanne",
+      "ingredienten": [
+        {
+          "n": "speculoos",
+          "q": 300,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "250 g voor de bodem, de rest voor erover"
+        },
+        {
+          "n": "boter",
+          "q": 100,
+          "u": "g",
+          "a": "Zuivel & eieren",
+          "x": "gesmolten"
+        },
+        {
+          "n": "roomkaas",
+          "q": 400,
+          "u": "g",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "slagroom",
+          "q": 250,
+          "u": "ml",
+          "a": "Zuivel & eieren"
+        },
+        {
+          "n": "witte chocolade",
+          "q": 200,
+          "u": "g",
+          "a": "Voorraadkast",
+          "x": "gesmolten, iets afgekoeld"
+        },
+        {
+          "n": "speculoospasta",
+          "q": 270,
+          "u": "g",
+          "a": "Blik & potten",
+          "x": "150 g voor de vulling, 120 g voor erover"
+        }
+      ],
+      "stappen": [
+        "Maal 250 g speculoos fijn, meng met de boter en druk stevig aan in een springvorm. Zet in de koelkast.",
+        "Klop de roomkaas met 150 g speculoospasta glad en meng de gesmolten witte chocolade erdoor.",
+        "Klop de slagroom stijf en spatel die erdoor. Verdeel over de bodem en strijk glad.",
+        "Smelt 120 g speculoospasta kort in de magnetron en schenk over de cheesecake.",
+        "Bestrooi met verkruimelde speculoos en laat minstens 4 uur opstijven in de koelkast."
+      ],
+      "vega": true
+    },
+    {
+      "id": "ijsthee",
+      "naam": "Zelfgemaakte ijsthee",
+      "beschrijving": "Koude thee met citroen, sinaasappel en munt.",
+      "keuken": "Drinken",
+      "tijd": 10,
+      "tijdNotitie": "zonder afkoelen",
+      "personen": 4,
+      "personenNotitie": "1 liter (hoeveelheden geschat, het bericht noemt ze niet)",
+      "foto": "foto/ijsthee.jpg",
+      "fotoBron": "@rudolphvanveen_official (Instagram)",
+      "bron": "Instagram – @rudolphvanveen_official",
+      "ingredienten": [
+        {
+          "n": "water",
+          "q": 1000,
+          "u": "ml",
+          "a": "Voorraadkast",
+          "geenBoodschap": true
+        },
+        {
+          "n": "theezakje",
+          "mv": "theezakjes",
+          "q": 4,
+          "u": "",
+          "a": "Voorraadkast",
+          "x": "zwarte thee",
+          "heel": true
+        },
+        {
+          "n": "suiker",
+          "q": 2,
+          "u": "el",
+          "a": "Voorraadkast",
+          "x": "of honing, naar keuze"
+        },
+        {
+          "n": "citroen",
+          "mv": "citroenen",
+          "q": 0.5,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "goed gewassen, in plakjes"
+        },
+        {
+          "n": "sinaasappel",
+          "mv": "sinaasappels",
+          "q": 0.5,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "goed gewassen, in plakjes"
+        },
+        {
+          "n": "munt",
+          "q": null,
+          "u": "",
+          "a": "Groente & fruit",
+          "x": "vers"
+        },
+        {
+          "n": "ijsblokjes",
+          "q": null,
+          "u": "",
+          "a": "Voorraadkast"
+        }
+      ],
+      "stappen": [
+        "Zet de thee met kokend water, laat 4 minuten trekken en haal de zakjes eruit. Roer de suiker erdoor.",
+        "Leg de plakjes citroen en sinaasappel in de warme thee en laat afkoelen.",
+        "Schenk de afgekoelde thee in een kan met veel ijsblokjes en munt.",
+        "In de koelkast blijft de ijsthee een paar dagen goed."
+      ],
+      "vega": true
     }
   ]
 }
