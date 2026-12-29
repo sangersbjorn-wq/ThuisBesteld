@@ -328,7 +328,9 @@ function beeld(r){
 function pastTijd(t){
   return filter.tijd === 'alles' || (filter.tijd === 'snel' && t <= 30) || (filter.tijd === 'midden' && t > 30 && t <= 60) || (filter.tijd === 'lang' && t > 60);
 }
-const EMOJI = { Alles:'🍽️', Italiaans:'🍝', Indiaas:'🍛', Grieks:'🫒', Surinaams:'🫓', Aziatisch:'🥢', Hollands:'🥔', 'Midden-Oosters':'🧆', Fusion:'🌯' };
+const EMOJI = { Alles:'🍽️', Italiaans:'🍝', Indiaas:'🍛', Grieks:'🫒', Surinaams:'🫓', Aziatisch:'🥢', Hollands:'🥔', 'Midden-Oosters':'🧆', Fusion:'🌯', Indisch:'🌶️', Amerikaans:'🥪', Zoet:'🍰' };
+// Zoet bak je als heel recept, de rest begint op 2 personen
+const startP = r => r && r.keuken === 'Zoet' ? r.personen : 2;
 const SNEL = [ ['t','snel','Snel klaar','⚡','#FF8A1F'], ['t','midden','Avondje','🍳','#5B3F6E'], ['t','lang','Uitpakken','🍲','#E9A7B4'], ['v','1','Vega','🌱','#BFD9E2'] ];
 function pastZoek(r){
   const q = filter.q.trim().toLowerCase(); if (!q) return true;
@@ -358,7 +360,7 @@ let open = null; // {r, p, restje}
 function openRecept(id){
   const r = R.find(x => x.id === id); if (!r) return;
   const m = mandje.find(x => x.id === id);
-  open = { r, p: m ? m.p : 2, restje: m ? !!m.restje : false };
+  open = { r, p: m ? m.p : startP(r), restje: m ? !!m.restje : false };
   tekenDetail();
   $('#detail').scrollTop = 0;
   $('#detail').classList.add('open');
@@ -396,7 +398,7 @@ function bewaarMandje(){ bewaar('tb-mandje', mandje); const b = $('#badge'); b.t
 function toggleMandje(id){
   const i = mandje.findIndex(m => m.id === id);
   if (i >= 0){ mandje.splice(i, 1); toast('Uit je bestelling gehaald'); }
-  else { mandje.push({ id, p: 2, restje: false }); toast('Toegevoegd aan je bestelling'); }
+  else { mandje.push({ id, p: startP(R.find(r => r.id === id)), restje: false }); toast('Toegevoegd aan je bestelling'); }
   bewaarMandje(); tekenMenu();
 }
 function tekenBestelling(){
