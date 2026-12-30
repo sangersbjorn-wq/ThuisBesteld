@@ -920,7 +920,7 @@ document.addEventListener('click', e => {
 });
 
 $('#zoek').addEventListener('input', e => { filter.q = e.target.value; tekenMenu(); });
-fetch('recepten.json', { cache: 'no-cache' })
+fetch('voorbeeld/recepten.json', { cache: 'no-cache' })
   .then(r => r.json())
   .then(d => { R = d.recepten || []; mandje = mandje.filter(m => R.some(r => r.id === m.id)); bewaarMandje(); tekenMenu(); verversTab(); })
   .catch(() => { $('#lijst').innerHTML = '<div class="leeg">De recepten konden niet geladen worden.<br>Check je internet en probeer opnieuw.</div>'; });
