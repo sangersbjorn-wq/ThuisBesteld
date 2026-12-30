@@ -456,10 +456,10 @@ const HART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 
 
 /* ---------- menu ---------- */
 const EMOJI = { Italiaans:'🍝', Indiaas:'🍛', Grieks:'🫒', Surinaams:'🫓', Aziatisch:'🥢', Hollands:'🥔', 'Midden-Oosters':'🧆', Fusion:'🌯', Indisch:'🌶️', Amerikaans:'🥪', Zoet:'🍰', Hapjes:'🥨', Drinken:'🍹' };
-const GANGEN = [['eten', 'Avondeten'], ['zoet', 'Zoet'], ['hapjes', 'Hapjes & drinken']];
-const gang = r => r.keuken === 'Zoet' ? 'zoet' : ['Hapjes', 'Drinken'].includes(r.keuken) ? 'hapjes' : 'eten';
+const GANGEN = [['eten', 'Avondeten'], ['broodjes', 'Broodjes'], ['zoet', 'Zoet'], ['hapjes', 'Hapjes', 'Hapjes & drinken']];
+const gang = r => r.broodje ? 'broodjes' : r.keuken === 'Zoet' ? 'zoet' : ['Hapjes', 'Drinken'].includes(r.keuken) ? 'hapjes' : 'eten';
 // Zoet, hapjes en drinken maak je als heel recept, de rest begint op 2 personen
-const startP = r => gang(r) === 'eten' ? 2 : r.personen;
+const startP = r => ['Zoet', 'Hapjes', 'Drinken'].includes(r.keuken) ? r.personen : 2;
 const TIJDEN = { snel: ['⚡ Snel klaar', t => t <= 30], midden: ['🍳 Avondje', t => t > 30 && t <= 60], lang: ['🍲 Uitpakken', t => t > 60] };
 
 function dagenGeleden(t){ const d = x => { x = new Date(x); return Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()); }; return Math.round((d(Date.now()) - d(t)) / 864e5); }
@@ -501,7 +501,7 @@ function tekenMenu(){
   if (!R.length) return;
   tekenFilters();
   const zicht = zichtbaar();
-  $('#aantal').textContent = (gefilterd() ? 'Gevonden' : GANGEN.find(g => g[0] === filter.gang)[1]) + ` (${zicht.length})`;
+  $('#aantal').textContent = (gefilterd() ? 'Gevonden' : GANGEN.find(g => g[0] === filter.gang).slice(-1)[0]) + ` (${zicht.length})`;
   $('#verras').classList.toggle('verborgen', zicht.length < 2);
   $('#lijst').innerHTML = zicht.length ? zicht.map(r => {
     const inM = mandje.some(m => m.id === r.id), l = laatst(r.id);

@@ -684,7 +684,8 @@
         "Warm de wraps op volgens de verpakking.",
         "Vul elke wrap met een handje sla en de helft van het zoete-aardappelmengsel. Schenk er wat chiliyoghurt over en serveer."
       ],
-      "vega": true
+      "vega": true,
+      "broodje": true
     },
     {
       "id": "curry-zoete-aardappel-kikkererwten",
@@ -1622,7 +1623,8 @@
         "Rooster de ciabatta en besmeer met mayonaise en mosterd.",
         "Haal de kip vlak voor het serveren door de saus. Leg de kip op het brood en schep de salade erover."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "chopped-cheese",
@@ -1746,7 +1748,8 @@
         "Besmeer de broodjes met mayonaise en ketchup en beleg met sla en tomaat.",
         "Schep het gehakt erin, snijd door en eet meteen."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "pastasaus-kalfsgehakt",
@@ -2616,7 +2619,8 @@
         "Bak de paratha's in een droge pan.",
         "Beleg met pulled chicken, cheddar, limoenmayonaise en zoetzure rode ui."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "draadjesvlees-indisch",
@@ -2973,7 +2977,8 @@
         "Haal ondertussen de zaadlijst uit de komkommer, rasp hem fijn en knijp het vocht eruit. Meng met de yoghurt, dille, het citroensap, 3 geraspte tenen knoflook, zout en peper.",
         "Serveer de arayes met de tzatziki."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "korean-bbq-noedelsalade",
@@ -4534,7 +4539,8 @@
         "Rooster het broodje kort op de snijkanten.",
         "Beleg met de burgers, ketchup, mosterd, augurk, rode ui, tomaat en sla."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "shawarmarol",
@@ -4680,7 +4686,8 @@
         "Roer 4 el olijfolie met 1 el tomatenpuree, de sumak, de rest van de za'atar en de granaatappelmelasse door elkaar.",
         "Bak de rollen een paar minuten per kant in de pan en bestrijk ze ondertussen met het mengsel. Serveer met de rest van de saus."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "pompoen-hot-honey-chorizo",
@@ -5944,7 +5951,8 @@
         "Leg de kip terug en laat met de deksel op de pan 1,5 uur op laag vuur sudderen, tot hij uit elkaar valt. Roer regelmatig en schraap over de bodem.",
         "Rooster de broodjes en beleg ze met zure room, sriracha, kip, cheddar, jalapeño en koriander."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "burritos-chicken-tikka",
@@ -6142,7 +6150,8 @@
         "Meng voor de dip 600 g Griekse yoghurt met het sap van 1 citroen, de melk, honing en bieslook.",
         "Bak de burrito's krokant in een pan, of vries ze in. Uit de vriezer: 2 minuten in de magnetron en dan 6–8 minuten in de airfryer op 190 °C."
       ],
-      "vega": false
+      "vega": false,
+      "broodje": true
     },
     {
       "id": "sticky-gochujang-kip",
@@ -7006,7 +7015,8 @@
         "Vouw de randen naar binnen, druk goed dicht en druk de pita voorzichtig plat.",
         "Bak de pita's in een droge koekenpan op middelhoog vuur in een paar minuten per kant goudbruin."
       ],
-      "vega": true
+      "vega": true,
+      "broodje": true
     },
     {
       "id": "nachos-airfryer",
