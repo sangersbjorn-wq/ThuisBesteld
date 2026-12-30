@@ -238,7 +238,7 @@
       "keuken": "Italiaans",
       "tijd": 75,
       "personen": 6,
-      "foto": null,
+      "foto": "foto/lasagne-chorizo-ai.jpg",
       "bron": "Google Drive – Kookboek",
       "ingredienten": [
         {
@@ -379,7 +379,8 @@
         "Schep een laagje saus in een ovenschaal, leg er lasagnebladen op en herhaal. Eindig met vleessaus en bechamel en bestrooi met mozzarella en Parmezaanse kaas.",
         "Bak 30–35 minuten tot goudbruin en laat 5–10 minuten rusten."
       ],
-      "vega": false
+      "vega": false,
+      "fotoBron": "gemaakt met AI"
     },
     {
       "id": "giouvetsi",
@@ -2482,8 +2483,8 @@
       "tijdNotitie": "waarvan 1½ uur pruttelen",
       "personen": 4,
       "personenNotitie": "8 paratha's",
-      "foto": "foto/paratha-pulled-chicken.jpg",
-      "fotoBron": "@lynnvandevorst (Instagram)",
+      "foto": "foto/paratha-pulled-chicken-ai.jpg",
+      "fotoBron": "gemaakt met AI",
       "bron": "Instagram – @lynnvandevorst",
       "ingredienten": [
         {
@@ -2848,8 +2849,8 @@
       "tijd": 40,
       "tijdNotitie": "tijd geschat",
       "personen": 2,
-      "foto": "foto/arayes.jpg",
-      "fotoBron": "@bossecheft (Instagram)",
+      "foto": "foto/arayes-ai.jpg",
+      "fotoBron": "gemaakt met AI",
       "bron": "Instagram – @bossecheft",
       "ingredienten": [
         {
