@@ -391,7 +391,7 @@
       "tijdNotitie": "vooral pruttelen",
       "personen": 2,
       "personenNotitie": "2 à 3 personen",
-      "foto": null,
+      "foto": "foto/giouvetsi-ai.jpg",
       "bron": "Google Drive – Kookboek",
       "ingredienten": [
         {
@@ -482,7 +482,8 @@
         "Haal het laurierblad eruit, voeg de bouillon toe en breng aan de kook. Kook de orzo erin gaar (± 11 minuten) en blijf goed roeren. Is de bouillon op maar de orzo nog niet gaar? Doe er dan een scheutje bij.",
         "Zet het vuur uit en roer er wat geraspte Parmezaanse kaas door."
       ],
-      "vega": false
+      "vega": false,
+      "fotoBron": "gemaakt met AI"
     },
     {
       "id": "roti-zoete-aardappel",
@@ -491,7 +492,7 @@
       "keuken": "Surinaams",
       "tijd": 45,
       "personen": 2,
-      "foto": null,
+      "foto": "foto/roti-zoete-aardappel-ai.jpg",
       "bron": "Google Drive – Kookboek",
       "ingredienten": [
         {
@@ -600,7 +601,8 @@
         "Kook ondertussen de eieren hard. Doe de boontjes er de laatste 5–10 minuten bij.",
         "Warm de rotivellen op en serveer met de curry en de eieren."
       ],
-      "vega": false
+      "vega": false,
+      "fotoBron": "gemaakt met AI"
     },
     {
       "id": "wrap-zoete-aardappel",
@@ -609,7 +611,7 @@
       "keuken": "Fusion",
       "tijd": 25,
       "personen": 2,
-      "foto": null,
+      "foto": "foto/wrap-zoete-aardappel-ai.jpg",
       "bron": "Google Drive – Kookboek",
       "ingredienten": [
         {
@@ -686,7 +688,8 @@
         "Vul elke wrap met een handje sla en de helft van het zoete-aardappelmengsel. Schenk er wat chiliyoghurt over en serveer."
       ],
       "vega": true,
-      "broodje": true
+      "broodje": true,
+      "fotoBron": "gemaakt met AI"
     },
     {
       "id": "curry-zoete-aardappel-kikkererwten",
