@@ -1314,8 +1314,8 @@
       "tijd": 45,
       "personen": 4,
       "personenNotitie": "4 personen (geschat)",
-      "foto": null,
-      "fotoBron": "",
+      "foto": "foto/chinese-tomatensoep-ai.jpg",
+      "fotoBron": "gemaakt met AI",
       "bron": "Screenshot van Bjorn",
       "ingredienten": [
         {
